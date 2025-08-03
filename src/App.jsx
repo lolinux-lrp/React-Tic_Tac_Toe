@@ -17,7 +17,7 @@ const Board = ({xIsNext, squares, onPlay}) => {
       return;
     }
 
-    xIsNext? nextSquares[i] = "x" : nextSquares[i] = "O";
+    xIsNext? nextSquares[i] = "X" : nextSquares[i] = "O";
     //setXIsNext(!xIsNext);
     onPlay(nextSquares);
   }
