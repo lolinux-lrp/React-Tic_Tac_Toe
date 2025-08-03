@@ -25,9 +25,9 @@ const Board = ({xIsNext, squares, onPlay}) => {
   const winner = calculateWinner(squares);
   let status;
   if (winner) {
-    status = 'Winner: ' + winner + '\nReload page to start new Game';
+    status = 'Winner: ' + winner ;
   } else if(squares.every(element => element != null)){
-    status = 'Tie.\nReload page to start new Game';
+    status = 'Tie.';
   } else {
     status = 'Next player: ' + (xIsNext ? 'X' : 'O');
   }
