@@ -1,0 +1,25 @@
+.square {
+  background: #080808;
+  border: 1px solid #999;
+  float: left;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 34px;
+  height: 34px;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 45px;
+  height: 45px;
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+  gap: 20px; /* Optional: Adds some space between the board and the list */
+}
+
+.status{
+  white-space:pre-line;
+}
